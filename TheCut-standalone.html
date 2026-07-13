@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0B1618">
+<title>The Cut</title>
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22The%20Cut%20%5Cu2014%20Training%20%26%20Diet%22%2C%22short_name%22%3A%22The%20Cut%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%230B1618%22%2C%22theme_color%22%3A%22%230B1618%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAHpUlEQVR4nO3d3YtdVxnH8edZa%2B2955w9kzPJhDhBY1Ol0ZQihVAvhIjVP0CC6E1BQbzoi%2BCFIlLUC/FCpAqCbxBvFHolUrz2QiEgqER6UdpapeaFttOSpJmcOS/7Za3Hiz1JZqIR7Y/dzpn%2BPgzDeThz9pqX78ycGTZra3lkXYjeKvdOvwO02BgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQRgQQULfC6i/2aiJmanTu4wmJnJrTCaye1QR3R4tmarKrYf%2B%2B3jXVfbuos5MxHavKclkxyKS7Pbj/vtoImbiVJKJmfSn34AsWbM1ERETUac%2Bz9p5rSIm4rxzWWjntaqYiQveedfOG3ViSXwRRCRWbTeGpSzFlNrYvXFYylPTppi6Q4WlPNaNJVMRUfVFFqtGzBZo0VQ1tc9FXJZrTJJaExUxyXOto0mU7bHQujFJIiKiUuRa1SZdH07yTOtq%2B4HiJQ9az61Y0ixofw31FpCKxZSVg2Mf/4iIiGo7qzb/%2Bdra/cctJed9dX1ra%2BPa4ZP3xKbxeTbZuFaPpwdPHItV7Yt888KGiIyOr3fjmy9dzleG5fqhWDc%2By668cHF5/VCxupxiVOeuPn9hdO/RMCjEzGK69rfLhz50TL1blEVVZPn40eObFw662XOX2tXSvW8t1K3lQf/6cvX%2Bw%2BHwim%2BieSfnX64%2B/N68LDSZxCTPXqgePF54J05lUtmLr9SnPlDEJJnXK%2BN48Up76r7iTy/OX7vWht4a6isgVY1NHB5Zffipx0TEZeHG5TfO/%2Bg3Dz/1WKzqrBxu/OWFl54594nvPzq/dmNpbfT3Z85def7ix779%2Benrbw7fc/DZn/5WRB58/NPd%2BMfv/Orw/ffcd%2Bb0/Orm0qEDf/j6z0%2BcOb3%2B0MlmMvVF/vuv/ezUVz5z4NiR1MY4r8998xenv/slv5S74BdiURU7%2BcRnHz//kwcGl548e%2BOhD2ZnPnmgvh7zkX/0h69/8VMrH31gGKfJ5/rIDza%2B98jasfVMos0r%2B8KP3/jll48sFSpeL28033j66tNfXY%2B1%2BaH783PTs78bn/3W0c89%2BcqvXx0fWNG4WAF1LFk9noqIy0KzNUtNW4%2BnsaotWjOpUtPWm5N6PHUhtLM61k03hqW8rWoRuTXGumln9fYbe5%2BatplU9Y1JM535uk1N22zN6vG0%2B1qmNtbjqW9aF/xCLKpi9eZkPGljTFVjk8riVro%2BSWte69a2ZtZO0uY0DRptWtucprVJaqLNKmtauz5Jg1Yzr5vT1LQ2naRZbSOTrZnVrcWt1HS/DXvT/5No57rX6pyodjfUO3Uqqupvj7pzVBWRnaO62/fKznHnYZ3tHhdjURVR724uIk7Fu%2B0XVXFu19jdSLZrvONe78TdHLXPeoR/xhOIARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGEARGk9x3KLKXutaUkZt0Ni8mSddtT3hpt52gmIjtHS7fvlZ3jzsPeOeqCLGoW081FpNtAs3sxk5R2jfE/jU7vvDfdHHvd41f6Dkid5itDEXFZyJYHLgv5yjDmISuHWVm4LOSjMsWYj8owyH2e5aOyndf5qAxFLiK3Rp9nYZDnozK1bT4qXRayssgPlOrVF3l38HxlmNoYs%2BCCz1eG3X6XC7GoiuWjcqUMfuCKTMtC/bJbbc0vuzzo8kBD6VZVfK5Z0NHQDUsn0YpgWdDV0nWbbI6GLgs6LF2RmR%2B65YHmQf2yy4JKnw1peWS9nwNvb/O7fuqECLf53bfb/PYWkIiIWLJ2OhduNL5/NxrvNyDhpQ7%2B50UX9FIHvQdE%2Bxv/jCcIAyIIAyIIAyIIAyIIAyIIAyIIAyIIAyIIAyJI7%2BcDSa8XXHy36PmkHsDbcEJZ2/cS%2B55q/5eufKt6DMjMQrG0eu%2BJ/pZ4FzBRv3npH83WWL3v/fzC/1%2BfP4HM1LlidKjHJfY/UxfGr17cg%2Bl03obnQHv0I18Q1p1P9E6/G3fV93XjUz2%2B0esS%2B52p8xbjnn0O1PsJZbaHv3sWhKnu3f%2B29P4rTPfqt87i2NOfwL2bNi0EBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkQQBkSQfwGlCPqNUp8cyAAAAABJRU5ErkJggg%3D%3D%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image/png%22%2C%22purpose%22%3A%22any%22%7D%2C%7B%22src%22%3A%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAALCklEQVR4nO3awYokeULH8X9EZHbVdO30OnNo5g1EPC0%2BwOLFo15En2FeYln2Jea0D6AHQY%2BiDHpWBlxEvIggXkZYd3q3u6e7MuPvoQZkhuo%2B7ZBd/f186EtV/TIJmor8VkTmcvP0kwFAz3rpAwDgMgQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIOlz6AC1u3bSxv/vEc%2B/lsZhacrXP/zvB0nmOMw/aW53pgs2WM8z73%2BfYHvc%2BWm6efXPoYLmfOV89ejDnvPz3mGMty9eRmjPHq2XMzs8psjrks5/V63H1xZ1ke/2AdY7z4zT7mm18yH9BsGWMf6/X6%2BGp5y4Peb90AzH1uV8ff/dMfb1fHse/ju%2BfHHOu6v779t7/4fIzxe3/%2Bh%2BsjM7PEbC7rcT/9%2BKsvjvN01411GV/fzs/%2B9qsxxqd/9MPr43LvX80Pa3ba5wfX6%2Bf/8vIffvHi%2BnptXgdUbwEty5j79uj4o0//%2BNGTm3l7Hsu3z405l%2BN2%2B%2BsX//5X/zjG%2BNGnf3L88LGZWWG2b9vN6eXP/vO/t/PLsWxjjrGNV8/PP//7Z2OMn/7ZR1c32zjfU5MHNns9x8eH9ef/83f/9Pzx42U/FwtQDcCdOV/%2B8tn59Wme7js3Dtvt85d3V8Avf/ns9OrWzKww29dtOX/95a9Oj8/n8zLHHMdt/OrFN38if/nV%2BXdu763JA5u9vJ0fLeP5qzfcHGtoB2CMddvWwzbHuPfcWLfNzCw3W7d12Q7bchjLsixjjsP2/2%2BcHrblsC3znid7YLPDPo7bsoZf/YePgQJkCQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABEHS59ABe2n8/76TxP57Es3/rBnMsY%2B/lsZlab7evYz%2BfTeZ7O87zMMccyxuk872Z337/vyR7cbN6e5z5HWTsAy/LBx08ePbmZt/edG8ftcHUcyxhjfPDxk%2BOHj83MCrN92x6fHj399WE7b2PZxhxjG4%2BO57sHP/3hdnWzjfMY336yBzf78PUcHx1urpYRbkA1AHOOZTm/vv3is7/Zro5j3%2B/5lVnX/fXtfnseY3zx2V%2Bvj8zMErO5rMf99JOvvjzO0xzLGGNdxte38/V5jjF%2B%2Bpf/e31c7v3D%2BWHNTvv84Hr9/Bcvj1fLXr0QWG6efnLpY7icOV89e/HN9eE9Px1jWa6e3IwxXj17bmZWmc0xl%2BW8Xo%2B7L%2B4sy%2BMfrGOMF7/Zx3zzy%2BUDmi1j7GO9Xh9fLW950PutHYAx1m27/8S4M7%2B5Q2pmVputc//O8O4e%2BmF7y3M9sNkyxnlPvw1QDwBAlo%2BBAkQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQdLn0AlzbnpY8A3mvLcukj4I3qAVgO9f8B%2BF7N8/nSh8AbhV/%2B5lwOh6e//wfL4eA6AH77lmWeTl/%2B6z/P08l1wLspHIAxxhjL4SAA8L3wov/OqwdgzPnNP%2BC3zpn1bvMpIIAoAQCIEgCAKAEAiPImsDeB4XvjzHq31QOwHh/5GCh8L5ZlLu4xvNPSAZj7/uy//mOsfkfh%2B7Hvc98vfRC80XLz9JNLH8Ml7afbSx8CvM/Ww/HSh8Abpa8Axhjr8dGlDwHea%2B6vvsPqAfDbCWS5/Q0QJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABD1fy6Qio5ZLZqmAAAAAElFTkSuQmCC%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image/png%22%2C%22purpose%22%3A%22any%22%7D%2C%7B%22src%22%3A%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAKfElEQVR4nO3dz4qb1wGH4XMkjf%2B7JhtjegtdFrroJeQeeh2lhK5KC72KFrprt72D3ke7aEN3AZPEsaORThcztidOgkMNM9G8z4MNmp9k%2BMAavfokDTMfPn02AOjZ3PQBAHAzBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIEoAAKIEACBKAACiBAAgSgAAogQAIGp30wfAB5uXf19bY9lv5z7HGmOsNcYY8%2BptL/7Bte8XC6dLAE7eOj%2B%2Bs8ztxn4r98Ocr%2BdxfhhXH37nGNe5zzHWWpvN3HyrE5yQ%2BfDps5s%2BBj7AHLv7d%2Bc3nznuX7waY5w9uDvst2pfd9d%2BrPHFy%2BMY49G9zRxvTxLWuO59zvFqv17t17fPFTgVzgBO1pzr/HDn0YOP//Trs8f31/lhjDF32/0XL//%2Bq9%2BPMT7%2B82/OHt2z34L9zqN7%2B8N6cPz6t5/%2BZf/lV7/45L9zrH/87qdPHmzOD2OMsduO5y%2BOv/zk0zHG9ewv9%2BujJ7s//PWzP/7ts5882Z0fvBh0kgTgxM1x9vj%2BnccP3jxwzNfPx%2B48vn/26L79Fux3Ht2fh3XnuH3ycLtflx/cePJg89GDzf4wxhhn27f3iOvZX%2BzX40fbe2fT2wAnTQBO3jo/rvPDxQPHuPKSsf1W7Ye1jocr14/zw9gfxv7Kl9e5nx/GOl9Hj/4nTgBO3xxjzssPZ8wrbwfYb9U%2Bxpxvrh%2Bvb/v25te%2Be%2Bn/FvBzAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUbubPgA%2B2BpjrbHWGBcX7Ld0X%2BvN9ePt9vbyNe9vFk6XAJy8udvM3fb15e3cbey3b59zzeN2t53r8iZjtx1nry%2Bfbcfuevf9cczd3MzBSROAE7fG/vOvxhjr/DDGmLvt/ouXF9d8/flXay37LdjHWvvD2h2/fv7lYf/ieLE/f3EcY5wfxhhjt7388tr2l/u1OTu83K%2BpAadsPnz67KaPgQ8wx%2B7%2B3Tmufheu/YtXY4yzB3eH/Vbt6%2B7ajzW%2BeHkcYzy6t5nj8oWiiwvXvM85Xu3XKw04ZQJw8tbh%2BM4ytxv7rdyPc76ex%2BE4rr4IP8e4zn2OsdbabLwKdNoE4PTN8c4zx7dP2%2By3a59jjXH57uu3n3df/%2B594FPnPYDTt8brM3X7Ld%2BvXv19D743tXOK/BwAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAET5pfCnz2/p5jvNedNHwI%2BdAJy8ufOfyHc5rrWON30Q/Kh57Dhla83d7unPfj53O%2BcBvLXW5uzO8//88/N//2tzdsd9g%2B8jACdv7nYCwDesNXe7Ob3Dx3sIwOlb6/IPXHB/4IfxHAEgyhnA6ZvT5z14l7sEP4AAnLx1fj6GD4NyxVprbnwEiPeaD58%2Bu%2Blj4IPM7famD4EfJR8D5X2cAZy8yzMAeIdXgXgfATh9vs%2BB/4tPAQFECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARAkAQJQAAEQJAECUAABECQBAlAAARP0PdxsO/Zj/BVAAAAAASUVORK5CYII%3D%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image/png%22%2C%22purpose%22%3A%22maskable%22%7D%5D%7D">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1618; --panel:#10242A; --panel2:#16323A;
+  --rule:#244A54; --rule2:#1B3A43;
+  --bone:#EDE6D6; --dim:#7FA0A8;
+  --train:#F2B138; --fuel:#63D3A6; --rest:#587A84;
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-bot:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{
+  background:var(--ink);color:var(--bone);
+  font-family:'Barlow',system-ui,sans-serif;font-size:15px;line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(76px + var(--safe-bot));
+  overscroll-behavior-y:none;
+}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+h1,h2,h3,.disp{font-family:'Anton','Arial Narrow',Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.02em;line-height:1}
+
+/* ---------- top bar ---------- */
+header{
+  position:sticky;top:0;z-index:20;background:var(--ink);
+  padding:calc(14px + var(--safe-top)) 18px 12px;
+  border-bottom:1px solid var(--rule2);
+}
+.hrow{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.hrow h1{font-size:26px}
+.hrow .sub{margin-top:5px}
+.phase{
+  font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.12em;
+  border:1px solid var(--rule);padding:4px 8px;color:var(--dim);white-space:nowrap;
+}
+/* thin progress-to-goal bar */
+.togo{margin-top:12px}
+.togo .lbl{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--dim);margin-bottom:5px}
+.gauge{position:relative;height:8px;overflow:hidden;background:repeating-linear-gradient(90deg,var(--rule) 0 6px,transparent 6px 9px)}
+.gauge i{position:absolute;inset:0 auto 0 0;width:0;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 9px);transition:width .8s cubic-bezier(.16,.84,.32,1)}
+
+main{padding:18px 18px 8px}
+.hide{display:none !important}
+
+/* ---------- day strip ---------- */
+.strip{display:flex;gap:6px;margin-bottom:20px}
+.strip button{
+  flex:1;background:transparent;border:1px solid var(--rule2);color:var(--dim);
+  font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;
+  padding:9px 0;cursor:pointer;
+}
+.strip button .dot{display:block;height:3px;margin:5px auto 0;width:14px;background:var(--rule)}
+.strip button.lift .dot{background:var(--train)}
+.strip button.cardio .dot{background:var(--fuel)}
+.strip button.rest .dot{background:var(--rest)}
+.strip button.on{border-color:var(--bone);color:var(--bone);background:var(--panel)}
+
+/* ---------- session card ---------- */
+.card{border:1px solid var(--rule2);background:linear-gradient(180deg,var(--panel),var(--ink));margin-bottom:16px}
+.card > .hd{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--rule2);flex-wrap:wrap}
+.card > .hd h2{font-size:20px;flex:1}
+.badge{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;color:var(--ink)}
+.badge.lift{background:var(--train)} .badge.cardio{background:var(--fuel)} .badge.rest{background:var(--rest);color:var(--bone)}
+.card > .bd{padding:6px 16px 16px}
+
+/* ---------- exercise rows ---------- */
+.ex{border-bottom:1px solid var(--rule2);padding:12px 0}
+.ex:last-of-type{border-bottom:0}
+.ex .top{display:flex;align-items:baseline;gap:8px}
+.ex .nm{flex:1;font-size:15px}
+.ex.key .nm{color:var(--train);font-weight:600}
+.ex .rp{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);white-space:nowrap}
+.sets{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.set{
+  width:34px;height:34px;border:1px solid var(--rule);background:transparent;color:var(--dim);
+  font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:.12s;
+}
+.set.done{background:var(--train);border-color:var(--train);color:var(--ink)}
+.ex .load{
+  margin-left:auto;width:96px;background:transparent;border:0;border-bottom:1px dotted var(--rule);
+  color:var(--bone);font-family:'JetBrains Mono',monospace;font-size:12px;padding:4px 2px;text-align:right;
+}
+.ex .load::placeholder{color:var(--rule)}
+.ex .load:focus{outline:0;border-bottom-color:var(--train)}
+
+/* ---------- meals ---------- */
+.meal{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid var(--rule2);align-items:flex-start;cursor:pointer}
+.meal:last-of-type{border-bottom:0}
+.tick{
+  width:22px;height:22px;flex-shrink:0;border:1px solid var(--rule);margin-top:2px;
+  display:flex;align-items:center;justify-content:center;transition:.12s;
+}
+.tick svg{width:12px;height:12px;opacity:0}
+.meal.done .tick{background:var(--fuel);border-color:var(--fuel)}
+.meal.done .tick svg{opacity:1}
+.meal.done .txt{color:var(--dim);text-decoration:line-through;text-decoration-color:var(--rule)}
+.meal .txt{flex:1;font-size:14.5px}
+.meal .when{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;color:var(--dim);display:block;margin-bottom:2px}
+.meal .kc{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--dim);white-space:nowrap;padding-top:14px}
+
+/* ---------- macro meters ---------- */
+.macros{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule2)}
+.mac{display:grid;grid-template-columns:56px 1fr 76px;gap:9px;align-items:center;margin-bottom:9px}
+.mac .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+.mac .v{font-family:'JetBrains Mono',monospace;font-size:11px;text-align:right;font-weight:700}
+.mac.p .gauge i,.mac.p .v{color:var(--fuel)}
+.mac.c .gauge i,.mac.c .v{color:var(--train)}
+.mac.f .gauge i,.mac.f .v{color:var(--rest)}
+.mac.k1 .gauge i,.mac.k1 .v{color:var(--bone)}
+
+.note{font-size:13.5px;color:var(--dim);margin-top:14px;padding-top:12px;border-top:1px solid var(--rule2)}
+.note b{color:var(--bone);font-weight:600}
+
+/* ---------- steps ---------- */
+.steps{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--rule2);margin-bottom:16px}
+.steps .k{flex:1}
+.steps input{
+  width:88px;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--bone);
+  font-family:'JetBrains Mono',monospace;font-size:16px;text-align:right;padding:4px 0;
+}
+.steps input:focus{outline:0;border-bottom-color:var(--train)}
+
+/* ---------- log ---------- */
+.wbox{display:flex;gap:10px;margin-bottom:20px}
+.wbox input{
+  flex:1;background:var(--panel);border:1px solid var(--rule2);color:var(--bone);
+  font-family:'JetBrains Mono',monospace;font-size:17px;padding:13px 14px;
+}
+.wbox input:focus{outline:0;border-color:var(--train)}
+.wbox button{
+  background:var(--train);border:0;color:var(--ink);font-family:'Anton',sans-serif;
+  text-transform:uppercase;font-size:15px;letter-spacing:.04em;padding:0 20px;cursor:pointer;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule2);border:1px solid var(--rule2);margin-bottom:20px}
+.stat{background:var(--ink);padding:14px 12px}
+.stat .n{font-family:'Anton',sans-serif;font-size:26px;margin:5px 0 2px}
+.stat .n small{font-size:12px;color:var(--dim);margin-left:2px}
+.stat .s{font-size:12px;color:var(--dim)}
+.chartwrap{border:1px solid var(--rule2);padding:16px 12px 10px;margin-bottom:20px}
+.hist{border-top:1px solid var(--rule2)}
+.hrec{display:flex;justify-content:space-between;padding:11px 2px;border-bottom:1px solid var(--rule2);font-family:'JetBrains Mono',monospace;font-size:13px}
+.hrec .d{color:var(--dim);font-size:12px}
+.hrec .x{color:var(--rule);cursor:pointer;padding:0 6px}
+.empty{color:var(--dim);font-size:14px;padding:28px 0;text-align:center}
+
+/* ---------- rules page ---------- */
+.rule{border:1px solid var(--rule2);padding:16px;margin-bottom:10px}
+.rule .n{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--train);margin-bottom:8px}
+.rule h3{font-size:16px;margin-bottom:5px}
+.rule p{font-size:13.5px;color:var(--dim)}
+
+/* ---------- bottom nav ---------- */
+nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;
+  background:var(--panel);border-top:1px solid var(--rule2);
+  padding-bottom:var(--safe-bot);
+}
+nav button{
+  flex:1;background:transparent;border:0;color:var(--dim);cursor:pointer;
+  padding:11px 0 12px;display:flex;flex-direction:column;align-items:center;gap:4px;
+  font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
+}
+nav button svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.6}
+nav button.on{color:var(--train)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--train);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hrow">
+    <div>
+      <h1 id="hTitle">Today</h1>
+      <div class="sub eyebrow" id="hSub">—</div>
+    </div>
+    <span class="phase" id="hPhase">PHASE 1</span>
+  </div>
+  <div class="togo">
+    <div class="lbl"><span id="tgA">92.3 kg</span><span id="tgB">Target 79.5 kg</span></div>
+    <div class="gauge" style="color:var(--fuel)"><i id="tgFill" style="width:0"></i></div>
+  </div>
+</header>
+
+<main>
+  <!-- ===== TODAY ===== -->
+  <section id="vToday">
+    <div class="strip" id="strip"></div>
+    <div id="session"></div>
+    <div class="steps">
+      <span class="k"><span class="eyebrow">Steps today</span><br><span style="font-size:13px;color:var(--dim)">Target 10,000–12,000</span></span>
+      <input id="steps" class="mono" type="number" inputmode="numeric" placeholder="0">
+    </div>
+    <div id="diet"></div>
+  </section>
+
+  <!-- ===== LOG ===== -->
+  <section id="vLog" class="hide">
+    <div class="wbox">
+      <input id="wIn" type="number" step="0.1" inputmode="decimal" placeholder="Weight this morning, kg">
+      <button id="wAdd">Log</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="eyebrow">Now</span><div class="n mono" id="sNow">—</div><span class="s">7-day average</span></div>
+      <div class="stat"><span class="eyebrow">Lost</span><div class="n mono" id="sLost">—</div><span class="s">since start</span></div>
+      <div class="stat"><span class="eyebrow">To go</span><div class="n mono" id="sTogo">—</div><span class="s">to 79.5 kg</span></div>
+    </div>
+    <div class="chartwrap">
+      <div class="eyebrow" style="margin-bottom:12px">You vs the 0.5 kg/week plan</div>
+      <svg id="chart" viewBox="0 0 340 150" width="100%" height="150" preserveAspectRatio="none"></svg>
+    </div>
+    <div class="eyebrow" style="margin-bottom:8px">History</div>
+    <div class="hist" id="hist"></div>
+  </section>
+
+  <!-- ===== RULES ===== -->
+  <section id="vRules" class="hide"></section>
+</main>
+
+<nav>
+  <button data-v="Today" class="on"><svg viewBox="0 0 24 24"><path d="M4 5h16v15H4z"/><path d="M4 9h16M9 3v4M15 3v4"/></svg>Today</button>
+  <button data-v="Log"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg>Log</button>
+  <button data-v="Rules"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Rules</button>
+</nav>
+
+<script>
+/* ============================================================
+   STORAGE — localStorage with an in-memory fallback so the app
+   also runs inside sandboxed previews.
+   ============================================================ */
+var S = (function(){
+  var ok = false, mem = {};
+  try { localStorage.setItem('__t','1'); localStorage.removeItem('__t'); ok = true; } catch(e){}
+  return {
+    get: function(k, d){
+      try { var v = ok ? localStorage.getItem(k) : mem[k];
+            return v == null ? d : JSON.parse(v); } catch(e){ return d; }
+    },
+    set: function(k, v){
+      var s = JSON.stringify(v);
+      try { if (ok) localStorage.setItem(k, s); else mem[k] = s; } catch(e){ mem[k] = s; }
+    }
+  };
+})();
+
+var START = 92.3, GOAL = 79.5, FFM = 71.5;
+
+/* ============================================================
+   PLAN — indexed 0=Sun … 6=Sat to match Date.getDay()
+   ============================================================ */
+var PLAN = [
+  { day:'Sun', type:'rest', title:'Rest', kcal:2100, p:195, c:170, f:70,
+    ex:[
+      {n:'Easy walk', r:'8–10k steps', s:1},
+      {n:'Mobility / stretch', r:'15 min', s:1},
+      {n:'Sleep', r:'8 h', s:1},
+      {n:'Log the week average', r:'Mon AM', s:1}
+    ],
+    note:'<b>Rest is not the absence of the plan.</b> It is the part where the muscle you protected all week gets to stay. Do nothing, deliberately.',
+    meals:[
+      {t:'08:30', m:'4 eggs + 100 g paneer bhurji · 1 roti · black coffee', k:550, pr:45},
+      {t:'12:00', m:'200 g Greek yogurt · 1 apple', k:250, pr:22},
+      {t:'14:00', m:'200 g grilled chicken · ½ cup rice · dal · large salad', k:700, pr:58},
+      {t:'17:00', m:'1 scoop whey', k:130, pr:25},
+      {t:'20:30', m:'180 g fish or paneer · big sabzi + salad · no roti', k:470, pr:45}
+    ]},
+  { day:'Mon', type:'lift', title:'Upper A · Push', kcal:2450, p:190, c:250, f:75,
+    ex:[
+      {n:'Incline DB press', r:'6–10', s:4},
+      {n:'Weighted dip / flat bench', r:'8–12', s:3},
+      {n:'Seated DB shoulder press', r:'8–12', s:3},
+      {n:'Lateral raise', r:'12–20', s:4, key:1},
+      {n:'Cable fly', r:'12–15', s:3},
+      {n:'Rope pushdown', r:'12–15', s:3},
+      {n:'Overhead triceps ext.', r:'12–15', s:2},
+      {n:'Face pull', r:'15–20', s:3}
+    ],
+    note:'<b>Lateral raises are the money set.</b> The look you want is a shoulder-to-waist ratio, not just low body fat. Side delts twice a week, last set to failure.',
+    meals:[
+      {t:'07:30', m:'4 eggs + 3 whites bhurji · 2 slices multigrain toast · black coffee', k:550, pr:40},
+      {t:'11:00', m:'200 g Greek yogurt · 1 guava', k:250, pr:22},
+      {t:'13:30', m:'180 g grilled chicken breast · 1 cup rice · dal · large salad', k:700, pr:55},
+      {t:'POST-LIFT', m:'1 scoop whey · 1 banana', k:300, pr:28},
+      {t:'20:30', m:'150 g fish tikka · 2 rotis · sabzi · salad', k:650, pr:45}
+    ]},
+  { day:'Tue', type:'lift', title:'Lower A · Quad', kcal:2450, p:190, c:250, f:75,
+    ex:[
+      {n:'Back or front squat', r:'5–8', s:4},
+      {n:'Bulgarian split squat', r:'8–10 /leg', s:3},
+      {n:'Leg press or hack squat', r:'10–12', s:3},
+      {n:'Leg extension', r:'12–15', s:3},
+      {n:'Standing calf raise', r:'10–15', s:4},
+      {n:'Hanging leg raise', r:'10–15', s:3},
+      {n:'Cable crunch', r:'12–15', s:3}
+    ],
+    note:'<b>Leave 1–2 reps in reserve on the squat.</b> In a deficit, holding your load is the win. Chasing a PR is how you get hurt.',
+    meals:[
+      {t:'07:30', m:'3 eggs + 100 g paneer bhurji · 1 roti · black coffee', k:550, pr:40},
+      {t:'11:00', m:'200 g Greek yogurt · 1 apple', k:250, pr:22},
+      {t:'13:30', m:'180 g chicken curry (2 tsp oil) · 1 cup rice · rajma · salad', k:700, pr:55},
+      {t:'POST-LIFT', m:'1 scoop whey · 1 banana', k:300, pr:28},
+      {t:'20:30', m:'200 g paneer tikka · 1 roti · sabzi · salad', k:650, pr:45}
+    ]},
+  { day:'Wed', type:'cardio', title:'Zone 2 · Easy', kcal:2350, p:190, c:235, f:72,
+    ex:[
+      {n:'Easy run / row / bike', r:'45–60 min', s:1},
+      {n:'Heart rate', r:'130–145 bpm', s:1},
+      {n:'Ab wheel', r:'8–12', s:3},
+      {n:'Pallof press', r:'30 s /side', s:3}
+    ],
+    note:'<b>If you can\'t hold a conversation, you\'re going too hard.</b> Zone 2 burns fat and costs almost nothing in recovery — that is the entire point. Racing this steals from Thursday.',
+    meals:[
+      {t:'07:30', m:'60 g oats · 1 scoop whey · 200 ml milk · 2 boiled eggs', k:550, pr:40},
+      {t:'11:00', m:'200 g Greek yogurt · 1 orange', k:250, pr:22},
+      {t:'13:30', m:'180 g fish curry · 1 cup rice · dal · salad', k:680, pr:55},
+      {t:'POST-RUN', m:'1 scoop whey · 1 fruit', k:300, pr:28},
+      {t:'20:30', m:'150 g chicken · 2 rotis · sabzi · salad', k:570, pr:45}
+    ]},
+  { day:'Thu', type:'lift', title:'Upper B · Pull', kcal:2450, p:190, c:250, f:75,
+    ex:[
+      {n:'Weighted pull-up / pulldown', r:'6–10', s:4},
+      {n:'Chest-supported row', r:'8–12', s:4},
+      {n:'Single-arm DB row', r:'10–12', s:3},
+      {n:'Lateral raise', r:'15–20', s:3, key:1},
+      {n:'Rear-delt fly', r:'15–20', s:3},
+      {n:'Incline DB curl', r:'10–12', s:3},
+      {n:'Hammer curl', r:'10–12', s:3},
+      {n:"Farmer's carry", r:'40 m', s:3}
+    ],
+    note:'<b>Lats build the top of the V.</b> Pull to the ribs, not the chin. Full stretch at the bottom of every rep.',
+    meals:[
+      {t:'07:30', m:'4 eggs + 3 whites omelette · 2 slices multigrain toast', k:550, pr:40},
+      {t:'11:00', m:'200 g hung curd · 1 pear', k:250, pr:22},
+      {t:'13:30', m:'180 g grilled fish · 1 cup rice · dal · salad', k:700, pr:55},
+      {t:'POST-LIFT', m:'1 scoop whey · 1 banana', k:300, pr:28},
+      {t:'20:30', m:'180 g chicken breast · 2 rotis · sabzi · salad', k:650, pr:45}
+    ]},
+  { day:'Fri', type:'lift', title:'Lower B · Hinge', kcal:2450, p:190, c:250, f:75,
+    ex:[
+      {n:'Romanian deadlift', r:'6–10', s:4},
+      {n:'Hip thrust', r:'8–12', s:3},
+      {n:'Walking lunge', r:'12 /leg', s:3},
+      {n:'Leg curl', r:'12–15', s:3},
+      {n:'Seated calf raise', r:'12–20', s:4},
+      {n:'Cable crunch', r:'12–15', s:3},
+      {n:'Side plank', r:'45 s /side', s:3}
+    ],
+    note:'<b>Hinge, don\'t squat the RDL.</b> Push the hips back, keep the bar shaving your thighs, stop when the hamstrings run out of stretch.',
+    meals:[
+      {t:'07:30', m:'3 eggs + 3 whites · 2 slices multigrain toast · black coffee', k:550, pr:40},
+      {t:'11:00', m:'200 g Greek yogurt · 1 guava', k:250, pr:22},
+      {t:'13:30', m:'180 g chicken · 1 cup rice · dal · large salad', k:700, pr:55},
+      {t:'POST-LIFT', m:'1 scoop whey · 1 banana', k:300, pr:28},
+      {t:'20:30', m:'200 g fish curry · 2 rotis · sabzi · salad', k:650, pr:45}
+    ]},
+  { day:'Sat', type:'cardio', title:'Conditioning · Hyrox', kcal:2550, p:190, c:280, f:75,
+    ex:[
+      {n:'Warm-up: row or ski', r:'10 min', s:1},
+      {n:'Sled push', r:'25 m', s:5},
+      {n:'Ski erg', r:'250 m', s:5},
+      {n:'Burpee broad jump', r:'× 10', s:5},
+      {n:"Farmer's carry", r:'50 m', s:5},
+      {n:'Wall balls', r:'× 20', s:5}
+    ],
+    note:'<b>Cap the whole thing at 60 minutes.</b> In a deficit, extra conditioning does not buy extra fat loss — it buys fatigue you pay for on Monday\'s bench. 90 s rest between rounds.',
+    meals:[
+      {t:'08:00', m:'80 g oats · 1 scoop whey · 200 ml milk · 1 banana', k:600, pr:42},
+      {t:'11:30', m:'3 boiled eggs · 1 fruit', k:250, pr:20},
+      {t:'13:30', m:'200 g chicken · 1½ cups rice · dal · salad', k:800, pr:58},
+      {t:'POST-WOD', m:'1 scoop whey · 1 banana', k:300, pr:28},
+      {t:'20:30', m:'150 g paneer or chicken · 2 rotis · sabzi · salad', k:600, pr:42}
+    ]}
+];
+
+var RULES = [
+  ['01','Protein first','35–50 g at every meal. Build the plate around it. This is the one thing standing between a cut and a shrink.'],
+  ['02','Three teaspoons','Total cooking oil per day, ghee included. Measured, not poured. This is where an Indian kitchen quietly leaks 400 kcal.'],
+  ['03','Nothing you drink','No juice, no sugar in chai, minimal alcohol. Liquid calories don\'t fill you up and alcohol blunts the next day\'s session.'],
+  ['04','Ten thousand steps','300–400 kcal a day at zero recovery cost. Take the call standing. Walk the corridor. It compounds.'],
+  ['05','Seven hours, minimum','Under-slept, you lose the same weight — but more of it is muscle. Sleep is the cheapest supplement you own.'],
+  ['06','When the scale stalls','Judge only the 7-day average. If it hasn\'t moved in 3 weeks: cut 150 kcal OR add 2,000 steps. One, not both.'],
+  ['07','Re-scan every 6–8 weeks','Fat-free mass should sit flat near 71 kg while fat falls. If it drops more than 0.5 kg between scans, the deficit is too steep.'],
+  ['08','Veg swaps','180 g chicken = 200 g paneer = 80 g dry soya chunks = 200 g tofu + 20 g whey. Same protein, same slot, no re-planning.']
+];
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+var $  = function(s){ return document.querySelector(s); };
+var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){
+  return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+function keyFor(d){ return d.toISOString().slice(0,10); }
+
+var today   = new Date();
+var viewIdx = today.getDay();          // which day of the plan is on screen
+var viewing = new Date(today);         // its date
+
+function dayState(k){ return S.get('d:' + k, { sets:{}, meals:{}, load:{}, steps:'' }); }
+function saveDay(k, st){ S.set('d:' + k, st); }
+
+/* ============================================================
+   RENDER — TODAY
+   ============================================================ */
+function renderStrip(){
+  var h = '';
+  for (var i = 1; i <= 7; i++){
+    var idx = i % 7;                                   // Mon…Sun order
+    var p = PLAN[idx];
+    h += '<button class="' + p.type + (idx === viewIdx ? ' on' : '') + '" data-i="' + idx + '">' +
+           esc(p.day.toUpperCase()) + '<span class="dot"></span></button>';
+  }
+  $('#strip').innerHTML = h;
+  Array.prototype.forEach.call($('#strip').children, function(b){
+    b.onclick = function(){
+      var i = +b.dataset.i;
+      viewIdx = i;
+      viewing = new Date(today);
+      viewing.setDate(today.getDate() + ((i - today.getDay() + 7) % 7));
+      renderToday();
+    };
+  });
+}
+
+function renderToday(){
+  var p  = PLAN[viewIdx];
+  var k  = keyFor(viewing);
+  var st = dayState(k);
+  var isToday = keyFor(today) === k;
+
+  $('#hTitle').textContent = isToday ? 'Today' : p.day;
+  $('#hSub').textContent   = viewing.toDateString().slice(4) + ' · ' + p.title;
+
+  renderStrip();
+
+  /* --- session --- */
+  var h = '<div class="card"><div class="hd"><h2>' + esc(p.title) + '</h2>' +
+          '<span class="badge ' + p.type + '">' + (p.type === 'rest' ? 'Rest' : p.type === 'lift' ? 'Lift' : 'Cardio') + '</span>' +
+          '</div><div class="bd">';
+  p.ex.forEach(function(e, ei){
+    h += '<div class="ex' + (e.key ? ' key' : '') + '">' +
+           '<div class="top"><span class="nm">' + esc(e.n) + '</span>' +
+           '<span class="rp">' + (e.s > 1 ? e.s + ' × ' : '') + esc(e.r) + '</span></div><div class="sets">';
+    for (var s = 0; s < e.s; s++){
+      var on = st.sets[ei + '-' + s] ? ' done' : '';
+      h += '<button class="set' + on + '" data-e="' + ei + '" data-s="' + s + '">' + (s + 1) + '</button>';
+    }
+    if (p.type === 'lift'){
+      h += '<input class="load" data-e="' + ei + '" placeholder="kg × reps" value="' + esc(st.load[ei] || '') + '">';
+    }
+    h += '</div></div>';
+  });
+  h += '<p class="note">' + p.note + '</p></div></div>';
+  $('#session').innerHTML = h;
+
+  Array.prototype.forEach.call($('#session').querySelectorAll('.set'), function(b){
+    b.onclick = function(){
+      var id = b.dataset.e + '-' + b.dataset.s;
+      var s2 = dayState(k);
+      s2.sets[id] = !s2.sets[id];
+      saveDay(k, s2);
+      b.classList.toggle('done', !!s2.sets[id]);
+    };
+  });
+  Array.prototype.forEach.call($('#session').querySelectorAll('.load'), function(inp){
+    inp.onchange = function(){
+      var s2 = dayState(k);
+      s2.load[inp.dataset.e] = inp.value;
+      saveDay(k, s2);
+    };
+  });
+
+  /* --- steps --- */
+  $('#steps').value = st.steps || '';
+  $('#steps').onchange = function(){
+    var s2 = dayState(k);
+    s2.steps = $('#steps').value;
+    saveDay(k, s2);
+  };
+
+  /* --- diet --- */
+  var dh = '<div class="card"><div class="hd"><h2>Fuel</h2>' +
+           '<span class="badge ' + (p.type === 'rest' ? 'rest' : 'cardio') + '">' + p.kcal.toLocaleString() + ' kcal</span>' +
+           '</div><div class="bd">';
+  p.meals.forEach(function(m, mi){
+    var on = st.meals[mi] ? ' done' : '';
+    dh += '<div class="meal' + on + '" data-m="' + mi + '">' +
+            '<span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#0B1618" stroke-width="3.5"><path d="M4 12l5 6L20 5"/></svg></span>' +
+            '<span class="txt"><span class="when">' + esc(m.t) + '</span>' + esc(m.m) + '</span>' +
+            '<span class="kc">' + m.pr + ' g</span></div>';
+  });
+  dh += '<div class="macros" id="macros"></div>';
+  if (p.type === 'cardio' && p.day === 'Sat'){
+    dh += '<p class="note"><b>Eat the carbs.</b> This refills glycogen and keeps next week\'s lifts alive. Not a cheat day — a working day.</p>';
+  }
+  dh += '</div></div>';
+  $('#diet').innerHTML = dh;
+
+  Array.prototype.forEach.call($('#diet').querySelectorAll('.meal'), function(el){
+    el.onclick = function(){
+      var mi = el.dataset.m;
+      var s2 = dayState(k);
+      s2.meals[mi] = !s2.meals[mi];
+      saveDay(k, s2);
+      el.classList.toggle('done', !!s2.meals[mi]);
+      renderMacros();
+    };
+  });
+  renderMacros();
+
+  function renderMacros(){
+    var s2 = dayState(k), kc = 0, pr = 0;
+    p.meals.forEach(function(m, mi){ if (s2.meals[mi]){ kc += m.k; pr += m.pr; } });
+    var rows = [
+      ['k1','Kcal',   kc, p.kcal, ''],
+      ['p', 'Protein',pr, p.p,    ' g']
+    ];
+    var out = '';
+    rows.forEach(function(r){
+      var pct = Math.min(100, Math.round(r[2] / r[3] * 100));
+      out += '<div class="mac ' + r[0] + '"><span class="k">' + r[1] + '</span>' +
+             '<span class="gauge"><i style="width:' + pct + '%"></i></span>' +
+             '<span class="v">' + r[2].toLocaleString() + '/' + r[3].toLocaleString() + r[4] + '</span></div>';
+    });
+    out += '<div class="mac c"><span class="k">Carbs</span><span class="gauge"><i style="width:100%"></i></span>' +
+           '<span class="v">' + p.c + ' g</span></div>' +
+           '<div class="mac f"><span class="k">Fat</span><span class="gauge"><i style="width:100%"></i></span>' +
+           '<span class="v">' + p.f + ' g</span></div>';
+    $('#macros').innerHTML = out;
+  }
+}
+
+/* ============================================================
+   RENDER — LOG
+   ============================================================ */
+function weights(){ return S.get('w', []); }
+
+function avg7(){
+  var w = weights().slice(-7);
+  if (!w.length) return null;
+  return w.reduce(function(a,b){ return a + b.kg; }, 0) / w.length;
+}
+
+function renderLog(){
+  var w = weights(), a = avg7();
+  var first = w.length ? w[0].kg : START;
+
+  $('#sNow').innerHTML  = a ? a.toFixed(1) + '<small>kg</small>' : '—';
+  $('#sLost').innerHTML = a ? (first - a).toFixed(1) + '<small>kg</small>' : '—';
+  $('#sTogo').innerHTML = a ? Math.max(0, a - GOAL).toFixed(1) + '<small>kg</small>' : (START - GOAL).toFixed(1) + '<small>kg</small>';
+
+  /* header progress */
+  var cur = a || START;
+  var pct = Math.max(0, Math.min(100, (START - cur) / (START - GOAL) * 100));
+  $('#tgFill').style.width = pct + '%';
+  $('#tgA').textContent = cur.toFixed(1) + ' kg';
+
+  /* chart */
+  var W = 340, H = 150, PAD = 8, top = 78, bot = 95;   // kg range
+  var y = function(kg){ return PAD + (top - kg) / (top - bot) * (H - PAD * 2); };
+  var startDate = w.length ? new Date(w[0].d) : today;
+  var x = function(day){ return PAD + Math.min(1, day / 224) * (W - PAD * 2); }; // 32 weeks
+
+  var proj = '';
+  for (var d = 0; d <= 224; d += 14){
+    var wk = d / 7;
+    var kg = START - 13 * (1 - Math.exp(-wk / 11));    // decelerating curve to ~79.5
+    proj += (d ? ' L' : 'M') + x(d).toFixed(1) + ' ' + y(kg).toFixed(1);
+  }
+
+  var real = '', dots = '';
+  w.forEach(function(pt, i){
+    var dd = Math.round((new Date(pt.d) - startDate) / 864e5);
+    var px = x(dd), py = y(pt.kg);
+    real += (i ? ' L' : 'M') + px.toFixed(1) + ' ' + py.toFixed(1);
+    dots += '<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="2.6" fill="#F2B138"/>';
+  });
+
+  $('#chart').innerHTML =
+    '<line x1="0" y1="' + y(GOAL) + '" x2="340" y2="' + y(GOAL) + '" stroke="#63D3A6" stroke-width="1" stroke-dasharray="3 4"/>' +
+    '<text x="4" y="' + (y(GOAL) - 5) + '" fill="#63D3A6" font-size="8" font-family="monospace">TARGET 79.5</text>' +
+    '<path d="' + proj + '" fill="none" stroke="#244A54" stroke-width="1.4" stroke-dasharray="4 4"/>' +
+    (real ? '<path d="' + real + '" fill="none" stroke="#F2B138" stroke-width="2"/>' + dots : '');
+
+  /* history */
+  if (!w.length){
+    $('#hist').innerHTML = '<p class="empty">No weigh-ins yet. Log one every morning, after the toilet, before food.</p>';
+    return;
+  }
+  var hh = '';
+  w.slice().reverse().forEach(function(pt, i){
+    hh += '<div class="hrec"><span class="d">' + new Date(pt.d).toDateString().slice(4, 10) + '</span>' +
+          '<span>' + pt.kg.toFixed(1) + ' kg <span class="x" data-i="' + (w.length - 1 - i) + '">✕</span></span></div>';
+  });
+  $('#hist').innerHTML = hh;
+  Array.prototype.forEach.call($('#hist').querySelectorAll('.x'), function(b){
+    b.onclick = function(){
+      var arr = weights();
+      arr.splice(+b.dataset.i, 1);
+      S.set('w', arr);
+      renderLog();
+    };
+  });
+}
+
+$('#wAdd').onclick = function(){
+  var v = parseFloat($('#wIn').value);
+  if (!v || v < 30 || v > 250) return;
+  var arr = weights();
+  var k = keyFor(today);
+  arr = arr.filter(function(p){ return p.d !== k; });         // one per day
+  arr.push({ d:k, kg:v });
+  arr.sort(function(a,b){ return a.d < b.d ? -1 : 1; });
+  S.set('w', arr);
+  $('#wIn').value = '';
+  renderLog();
+};
+
+/* ============================================================
+   RENDER — RULES
+   ============================================================ */
+$('#vRules').innerHTML = RULES.map(function(r){
+  return '<div class="rule"><div class="n">' + r[0] + '</div><h3>' + esc(r[1]) + '</h3><p>' + esc(r[2]) + '</p></div>';
+}).join('') +
+'<div class="rule" style="border-color:#F2B138"><div class="n">The point</div>' +
+'<h3>You already have the muscle</h3>' +
+'<p>Fat-free mass 71.5 kg. A man at 79.5 kg and 10% body fat carries about 72. Nothing has to be built — 12.9 kg of fat has to leave. Aim at the 2,400, the 190 g, the four sessions, the 10k steps. The photo is a by-product of doing those for 200 days.</p></div>';
+
+/* ============================================================
+   NAV
+   ============================================================ */
+Array.prototype.forEach.call(document.querySelectorAll('nav button'), function(b){
+  b.onclick = function(){
+    Array.prototype.forEach.call(document.querySelectorAll('nav button'), function(o){ o.classList.remove('on'); });
+    b.classList.add('on');
+    ['Today','Log','Rules'].forEach(function(v){
+      $('#v' + v).classList.toggle('hide', v !== b.dataset.v);
+    });
+    var t = { Today:'Today', Log:'Weight log', Rules:'The rules' }[b.dataset.v];
+    $('#hTitle').textContent = t;
+    if (b.dataset.v === 'Today') renderToday();
+    if (b.dataset.v === 'Log')   { $('#hSub').textContent = 'Weigh in every morning'; renderLog(); }
+    if (b.dataset.v === 'Rules') $('#hSub').textContent = 'Get these right, the rest follows';
+    window.scrollTo(0, 0);
+  };
+});
+
+/* ============================================================
+   BOOT
+   ============================================================ */
+renderToday();
+renderLog();
+
+</script>
+</body>
+</html>
